@@ -1,0 +1,58 @@
+{
+  "name": "hangul-kit",
+  "version": "0.1.0",
+  "description": "한국어 텍스트 처리 유틸리티 — 조사 선택, 자소 분해/조합, 숫자→한글 변환, 개인정보(PII) 마스킹 / Korean text utilities: josa picker, syllable disassemble/assemble, number-to-Korean, PII masking for LLM preprocessing",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "hangul",
+    "korean",
+    "한글",
+    "한국어",
+    "josa",
+    "조사",
+    "pii",
+    "masking",
+    "개인정보",
+    "llm",
+    "korean-text",
+    "nlp"
+  ],
+  "license": "MIT",
+  "author": "feelyday",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feelyday/hangul-kit.git"
+  },
+  "bugs": "https://github.com/feelyday/hangul-kit/issues",
+  "homepage": "https://github.com/feelyday/hangul-kit#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
