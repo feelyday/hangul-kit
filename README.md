@@ -1,12 +1,12 @@
-# hangul-kit
+# hangul-toolkit
 
 한국어 텍스트 처리에 필요한 것들을 한 곳에 모은 유틸리티 라이브러리.
 A toolkit of Korean (Hangul) text utilities for JavaScript/TypeScript.
 
-[![npm version](https://img.shields.io/npm/v/hangul-kit)](https://www.npmjs.com/package/hangul-kit)
-[![license](https://img.shields.io/npm/l/hangul-kit)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/hangul-toolkit)](https://www.npmjs.com/package/hangul-toolkit)
+[![license](https://img.shields.io/npm/l/hangul-toolkit)](LICENSE)
 
-## 왜 hangul-kit인가 / Why
+## 왜 hangul-toolkit인가 / Why
 
 한국어 서비스를 만들다 본면 매번 필요한데, 매번 직접 구현하게 되는 것들:
 
@@ -24,7 +24,7 @@ Korean identification numbers.
 ## 설치 / Installation
 
 ```bash
-npm install hangul-kit
+npm install hangul-toolkit
 ```
 
 Node.js 18+ / ESM·CommonJS·TypeScript 모두 지원합니다.
@@ -32,7 +32,7 @@ Node.js 18+ / ESM·CommonJS·TypeScript 모두 지원합니다.
 ## 빠른 시작 / Quick Start
 
 ```ts
-import { josa, disassemble, assemble, numberToKorean, formatWon, maskPII, detectPII } from 'hangul-kit';
+import { josa, disassemble, assemble, numberToKorean, formatWon, maskPII, detectPII } from 'hangul-toolkit';
 
 // 조사 자동 선택
 josa('사과', '을/를');    // '사과를'
@@ -103,7 +103,7 @@ detectPII('연락처 010-1234-5678');
 ## 사용 사례: LLM 프롬프트 전처리 / Use case: LLM prompt preprocessing
 
 ```ts
-import { maskPII } from 'hangul-kit';
+import { maskPII } from 'hangul-toolkit';
 
 const userPrompt = '내 번호가 010-1234-5678인데 요금제 문의할게';
 const safe = maskPII(userPrompt, { keepLast: 4 });

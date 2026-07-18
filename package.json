@@ -1,5 +1,5 @@
 {
-  "name": "hangul-kit",
+  "name": "hangul-toolkit",
   "version": "0.1.0",
   "description": "한국어 텍스트 처리 유틸리티 — 조사 선택, 자소 분해/조합, 숫자→한글 변환, 개인정보(PII) 마스킹 / Korean text utilities: josa picker, syllable disassemble/assemble, number-to-Korean, PII masking for LLM preprocessing",
   "type": "module",
@@ -43,10 +43,10 @@
   "author": "feelyday",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/feelyday/hangul-kit.git"
+    "url": "git+https://github.com/feelyday/hangul-toolkit.git"
   },
-  "bugs": "https://github.com/feelyday/hangul-kit/issues",
-  "homepage": "https://github.com/feelyday/hangul-kit#readme",
+  "bugs": "https://github.com/feelyday/hangul-toolkit/issues",
+  "homepage": "https://github.com/feelyday/hangul-toolkit#readme",
   "engines": {
     "node": ">=18"
   },
